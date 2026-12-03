@@ -1,8 +1,7 @@
-import {  FiCode, FiDatabase, FiPenTool, FiFileText, FiInstagram, FiLinkedin, FiGithub } from 'react-icons/fi'
+import { FiCode, FiDatabase, FiPenTool, FiFileText, FiInstagram, FiLinkedin, FiGithub } from 'react-icons/fi'
 import dompetku from '../assets/dompetku.jpeg'
-import rungBelajar from '../assets/ruang.png'
-
-
+import ruang from '../assets/ruang.png'
+import Jrb from '../assets/jrb.png'
 
 // Ganti seluruh isi file ini dengan data Anda.
 export const profile = {
@@ -22,8 +21,8 @@ export const navLinks = [
 ]
 
 export const socials = [
-  { label: 'Instagram', href: 'https://www.instagram.com/azhra_noorfa?utm_source=ig_web_button_share_sheet&srtk=ZDNlZDc0MzIxNw==', Icon: FiInstagram },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/az-zahra-nurfadila-puspita-ayu-6345872a6?utm_source=share_via&utm_content=profile&utm_medium=member_android', Icon: FiLinkedin },
+  { label: 'Instagram', href: 'https://www.instagram.com/azhra_noorfa', Icon: FiInstagram },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/az-zahra-nurfadila-puspita-ayu-6345872a6', Icon: FiLinkedin },
   { label: 'GitHub', href: 'https://github.com/Noorania', Icon: FiGithub },
 ]
 
@@ -41,16 +40,36 @@ export const missions = [
 export const services = [
   { title: 'Web Development', text: 'Membangun website modern, responsif, dan fungsional.', Icon: FiCode },
   { title: 'System & Database Analysis', text: 'Menganalisis sistem dan mengelola database secara efisien.', Icon: FiDatabase },
-  { title: 'UI/UX Design', text: 'Merancang desain antarmuka dan prototype menggunakan Figma.', Icon: FiPenTool }, 
+  { title: 'UI/UX Design', text: 'Merancang desain antarmuka dan prototype menggunakan Figma.', Icon: FiPenTool },
   { title: 'Administration & Documentation', text: 'Mengelola data, administrasi, dan dokumentasi sistem.', Icon: FiFileText },
 ]
 
 export const projects = [
-  { title: 'Dompetku', category: 'Mobile App', text: 'Sistem Dompet Digital seperti Dana, Ovo, Gopay.', tone: 'a', image: dompetku, github: 'https://github.com/Noorania/Dompetku_Azzahra_Nurfadila' },
-  { title: 'JrB Jewelry', category: 'Mobile App', text: 'Toko online dengan katalog dan alur pemesanan sederhana.', tone: 'b' },
-  { title: 'Ruang Belajar', category: 'Desain UI/UX', text: 'Rancangan antarmuka aplikasi belajar.', image : ruang , tone: 'c', link: 'https://www.figma.com/design/zMpErAl1GqLoTWRubG00at/ruang-belajar?t=sUR8cejKIL2NKjhl-1',
-    linkType: 'figma', },
-
-  
+  {
+    title: 'Dompetku',
+    category: 'Mobile App',
+    text: 'Sistem Dompet Digital seperti Dana, Ovo, Gopay.',
+    tone: 'a',
+    image: dompetku,
+    link: 'https://github.com/Noorania/Dompetku_Azzahra_Nurfadila',
+    linkType: 'github',
+  },
+  {
+    title: 'JrB Jewelry',
+    category: 'Mobile App',
+    text: 'Toko online dengan katalog dan alur pemesanan sederhana.',
+    tone: 'b',
+    image: Jrb,
+    link: 'https://www.figma.com/design/ryFniQio20ptmDKcHk78iS/UTS_semester4',
+    linkType: 'figma',
+  },
+  {
+    title: 'Ruang Belajar',
+    category: 'Desain UI/UX',
+    text: 'Rancangan antarmuka aplikasi belajar.',
+    tone: 'c',
+    image: ruang,
+    link: 'https://www.figma.com/design/zMpErAl1GqLoTWRubG00at/ruang-belajar',
+    linkType: 'figma',
+  },
 ]
-

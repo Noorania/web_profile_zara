@@ -1,4 +1,4 @@
-import { FaGithub } from 'react-icons/fa'
+import { FaFigma, FaGithub } from 'react-icons/fa'
 import SectionHeading from './SectionHeading.jsx'
 import { projects } from '../data/content.js'
 
