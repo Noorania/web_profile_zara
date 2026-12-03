@@ -1,7 +1,7 @@
 import {  FiCode, FiDatabase, FiPenTool, FiFileText, FiInstagram, FiLinkedin, FiGithub } from 'react-icons/fi'
 import dompetku from '../assets/dompetku.jpeg'
-import rungBelajar from '../assets/rung-belajar.png'
-import utsSemester4 from '../assets/uts-semester4.png'
+import rungBelajar from '../assets/ruang.png'
+
 
 
 // Ganti seluruh isi file ini dengan data Anda.
