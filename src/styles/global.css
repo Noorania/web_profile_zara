@@ -194,12 +194,19 @@ img, svg { max-width: 100%; }
 
 /* About */
 .about__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
-.about__bio { grid-column: 1 / -1; display: grid; grid-template-columns: 1.3fr 1fr; gap: 2.5rem; align-items: center; }
-.facts { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
-.facts li { display: flex; align-items: baseline; gap: .75rem; }
-.facts strong { font: 700 2rem var(--font-display); color: var(--heading); min-width: 6.5rem; }
-.facts span { color: var(--text-soft); }
+.about__bio {
+  grid-column: 1 / -1;
+  display: block;           
+}
+.about__bio p {
+  margin: 0;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;             
+  line-height: 1.8;
+}
 
+    
 /* Services */
 .services__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
 .services__grid .card { padding: 1.75rem; }

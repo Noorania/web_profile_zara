@@ -1,6 +1,6 @@
 import { FiEye, FiTarget } from 'react-icons/fi'
 import SectionHeading from './SectionHeading.jsx'
-import { facts, missions, vision } from '../data/content.js'
+import { missions, vision } from '../data/content.js'
 
 export default function About() {
   return (

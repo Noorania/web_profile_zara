@@ -1,5 +1,8 @@
 import {  FiCode, FiDatabase, FiPenTool, FiFileText, FiInstagram, FiLinkedin, FiGithub } from 'react-icons/fi'
 import dompetku from '../assets/dompetku.jpeg'
+import rungBelajar from '../assets/rung-belajar.png'
+import utsSemester4 from '../assets/uts-semester4.png'
+
 
 // Ganti seluruh isi file ini dengan data Anda.
 export const profile = {
@@ -45,9 +48,9 @@ export const services = [
 export const projects = [
   { title: 'Dompetku', category: 'Mobile App', text: 'Sistem Dompet Digital seperti Dana, Ovo, Gopay.', tone: 'a', image: dompetku, github: 'https://github.com/Noorania/Dompetku_Azzahra_Nurfadila' },
   { title: 'JrB Jewelry', category: 'Mobile App', text: 'Toko online dengan katalog dan alur pemesanan sederhana.', tone: 'b' },
-  { title: 'Fintrack', category: 'Desain UI/UX', text: 'Aplikasi pencatat keuangan pribadi untuk pemula.', tone: 'c' },
-  { title: 'Studio Lentera', category: 'Identitas Brand', text: 'Identitas visual studio yoga dan meditasi.', tone: 'b' },
-  { title: 'Kelas Daring', category: 'Website', text: 'Landing page pendaftaran kelas dengan konversi tinggi.', tone: 'c' },
-  { title: 'Pasar Tani', category: 'Desain UI/UX', text: 'Aplikasi pemesanan hasil tani langsung dari petani.', tone: 'a' },
+  { title: 'Ruang Belajar', category: 'Desain UI/UX', text: 'Rancangan antarmuka aplikasi belajar.', image : ruang , tone: 'c', link: 'https://www.figma.com/design/zMpErAl1GqLoTWRubG00at/ruang-belajar?t=sUR8cejKIL2NKjhl-1',
+    linkType: 'figma', },
+
+  
 ]
 
