@@ -1,7 +1,7 @@
 import { FiCode, FiDatabase, FiPenTool, FiFileText, FiInstagram, FiLinkedin, FiGithub } from 'react-icons/fi'
 import dompetku from '../assets/dompetku.jpeg'
 import ruang from '../assets/ruang.png'
-import Jrb from '../assets/jrb.png'
+import Jrb from '../assets/Jrb.png'
 
 // Ganti seluruh isi file ini dengan data Anda.
 export const profile = {
